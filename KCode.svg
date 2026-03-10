@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Creator: CorelDRAW -->
+<svg xmlns="http://www.w3.org/2000/svg" xml:space="preserve" width="1579px" height="1579px" version="1.1" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd"
+viewBox="0 0 405.14 405.14"
+ xmlns:xlink="http://www.w3.org/1999/xlink"
+ xmlns:xodm="http://www.corel.com/coreldraw/odm/2003">
+ <defs>
+  <style type="text/css">
+   <![CDATA[
+    .fil1 {fill:#FEFEFE;fill-rule:nonzero}
+    .fil0 {fill:url(#id0)}
+   ]]>
+  </style>
+  <linearGradient id="id0" gradientUnits="userSpaceOnUse" x1="398.14" y1="325.2" x2="19.67" y2="87.88">
+   <stop offset="0" style="stop-opacity:1; stop-color:#4528DC"/>
+   <stop offset="0.580392" style="stop-opacity:1; stop-color:#612CE1"/>
+   <stop offset="1" style="stop-opacity:1; stop-color:#7E30E6"/>
+  </linearGradient>
+ </defs>
+ <g id="Camada_x0020_1">
+  <metadata id="CorelCorpID_0Corel-Layer"/>
+  <path class="fil0" d="M32.67 61.97l259.63 -60.86c22.67,-5.31 45.56,8.89 50.87,31.56l60.86 259.63c5.31,22.67 -8.89,45.56 -31.56,50.87l-259.63 60.86c-22.67,5.31 -45.56,-8.89 -50.87,-31.56l-60.86 -259.63c-5.31,-22.67 8.89,-45.56 31.56,-50.87z"/>
+  <path class="fil1" d="M80.3 149.6c4.97,8.29 12.01,19.47 19.05,31.48 4.14,7.04 3.73,10.76 -2.48,19.88 -21.54,34.37 -39.76,68.33 -53.84,99.8 -8.7,17.81 37.27,35.62 43.07,23.19 9.94,-25.26 21.95,-51.76 36.86,-77.85 7.86,-13.67 8.69,-10.36 14.9,-0.42 35.62,57.15 72.89,127.97 94.43,136.25 23.19,9.11 75.78,-26.09 58.39,-29.4 -28.16,-7.04 -77.86,-68.75 -117.61,-122.59 -7.05,-9.52 -8.7,-9.52 3.31,-14.9 67.09,-29.41 163.99,-87.8 200.02,-139.57 1.66,-7.45 0,-15.73 -4.14,-24.43 -3.31,-7.45 -12.01,-19.46 -17.81,-16.56 -58.8,58.8 -147.43,139.97 -195.88,163.16 -7.04,4.14 -7.45,0 -4.55,-4.14 21.53,-31.89 45.14,-66.26 71.23,-99.8 48.03,-60.88 -7.46,-70.41 -39.76,-70.41 -55.49,0 -162.34,30.24 -164.82,97.32 -0.83,19.05 5.79,33.96 11.18,33.96 1.65,0 3.72,-0.41 4.97,-2.07 22.36,-35.61 97.73,-110.57 146.6,-110.57 13.25,0 22.36,8.7 -2.49,40.17 -18.63,23.61 -36.85,48.04 -53.83,73.3 -1.25,1.66 -2.49,6.63 -7.46,0l-4.55 -6.21c-7.04,-7.87 -37.69,-4.14 -34.79,0.41z"/>
+ </g>
+</svg>
